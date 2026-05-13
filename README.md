@@ -1,2 +1,6 @@
-# CARREIRA-1
-repositorio para carreira profissional
+MeuRepositorio/
+│
+├── projetos-academicos/
+├── projetos-pessoais/
+├── documentacao/
+└── README.md
